@@ -1,0 +1,16 @@
+Инструкция по сборке и запуску
+Требования:
+
+Java 17+
+Maven
+Сборка:
+mvn clean package
+Запуск:
+
+bash
+Копировать код
+java -jar target/minmum-0.0.1-SNAPSHOT.jar
+
+Доступ к Swagger UI:
+После запуска откройте в браузере:
+http://localhost:8080/swagger-ui.html
